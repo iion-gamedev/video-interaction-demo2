@@ -1,0 +1,1 @@
+export function getScaleUtils(a, e) { let t, i, n = /Mobi|Android/i.test(navigator.userAgent), s = window.innerWidth, g = window.innerHeight; e ? (t = a.game.canvas.width, i = a.game.canvas.height) : (t = a.sys.game.canvas.width, i = a.sys.game.canvas.height); let c = g / s; return n || (c = 1.85), { canvasWidth: t, canvasHeight: i, scaleFactor: c } }
